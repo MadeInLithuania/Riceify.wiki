@@ -4,7 +4,7 @@ This guide will walk you through installing Riceify on your Linux system.
 
 ## Riceify 
 
-### ### 🚀 Quick Install
+### 🚀 Quick Install
 
 The fastest way to get Riceify running on your system.
 ```bash
