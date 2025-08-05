@@ -75,10 +75,6 @@ TODO
 - [GitHub Issues](https://github.com/MadeInLithuania/Riceify/issues) - Report bugs
 - [GitHub Discussions](https://github.com/MadeInLithuania/Riceify/discussions) - Ask questions
 
-### Professional Support
-- [Enterprise Support](Enterprise-Support.md) - Commercial support options
-- [Consulting Services](Consulting-Services.md) - Custom implementations
-
 ## 🚧 Project Status
 
 ### Current Version
@@ -87,8 +83,8 @@ TODO
 - **Status**: Stable
 
 ### Development Status
-- **Active Development**: Yes
-- **Release Schedule**: Monthly releases
+- **Active Development**: ~
+- **Release Schedule**: To be defined
 - **Next Major Version**: To be defined
 
 ### Roadmap
